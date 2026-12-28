@@ -1,4 +1,3 @@
-
 <?php
 
 # Name: Egyir, Samuela Akosua Twumwaa
@@ -7,6 +6,7 @@
 
 # Q1: Encapsulation
 
+declare(strict_types = 1);
 
 class StudentRecord {
     public function __construct(
