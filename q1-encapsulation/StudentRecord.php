@@ -1,11 +1,12 @@
 
+<?php
+
 # Name: Egyir, Samuela Akosua Twumwaa
 
 # ID: 22480163
 
 # Q1: Encapsulation
 
-<?php
 
 class StudentRecord {
     public function __construct(
@@ -96,5 +97,3 @@ class StudentRecord {
         };
     }
 }
-
-?>
