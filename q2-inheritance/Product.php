@@ -36,7 +36,7 @@ class Product {
     }
 
     # To return Summary
-    final public function getSummary(): string {
+    public function getSummary(): string {
         return sprintf(
                 "%s (%s) - GHS %.2f",
                 $this->name,
