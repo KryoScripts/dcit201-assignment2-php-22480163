@@ -32,6 +32,7 @@ bool(false)
 
 bool(false)
 
+<br>
 
 === STUDENT DETAILS ===
 
@@ -43,6 +44,8 @@ Course count: 3
 
 Average: 74.67
 
+<br> 
+
 === GRADES ===
 
 DCIT 201: A
@@ -53,19 +56,25 @@ DCIT 207: C
 
 DCIT 999: N/A
 
+<br> 
 
 === EMPTY NAME TEST ===
 
 Caught exception: Name cannot be empty.
 
+<br>
+
 === PRIVATE SCORES TEST ===
 
 Caught error: Cannot access private property StudentRecord::$scores
+
+<br>
 
 === READONLY STUDENT ID TEST ===
 
 Caught error: Cannot modify readonly property StudentRecord::$studentId
 
+<br><br>
 
 
 
@@ -81,7 +90,7 @@ Dell Laptop (EL-001) - GHS 4500.00 | Warranty: 24
 
 Samsung Galaxy (SP-001) - GHS 2000.00 | Warranty: 12 | Storage: 256GB
 
-
+<br>
 
 === EXPIRY TESTS ===
 
@@ -89,11 +98,13 @@ Rice expired: bool(true)
 
 Milk expired: bool(false)
 
+<br>
 
 === SMARTPHONE DISCOUNT ===
 
 Samsung Galaxy (SP-001) - GHS 1800.00 | Warranty: 12 | Storage: 256GB
 
+<br>
 
 === INHERITANCE TESTS ===
 
@@ -101,7 +112,7 @@ bool(true)
 
 Parent class: ElectronicItem
 
-
+<br><br>
 
 
 **Q3**
@@ -119,11 +130,13 @@ Amount: GHS 200.00 | Method: Bank Transfer (GCB Bank) | Fee: GHS 3.50 | Total: G
 
 Total fees: GHS 10.50
 
+<br>
+
 === INVALID MOBILE MONEY TEST ===
 
 Caught exception: Phone number must be 10 digits starting with 0.
 
-
+<br><br>
 
 
 **Q4**
@@ -140,6 +153,7 @@ StudentID,Name,DCIT201
 
 Records: 3,Generated on 2026-12-28
 
+<br>
 
 === MARKDOWN REPORT ===
 
@@ -157,11 +171,15 @@ Records: 3,Generated on 2026-12-28
 
 **Records:** 3 | Generated on 2026-12-28
 
+<br>
+
 === SAVE REPORTS ===
 
 CSV saved to: output/student_scores.csv
 
 Markdown saved to: output/student_scores.md
+
+<br>
 
 === ABSTRACT CLASS TEST ===
 
@@ -173,7 +191,7 @@ Caught error: Cannot instantiate abstract class ReportExporter
 
 # README Answers
 
-**Q1**
+#**Q1**
 
 The difference between the **private** and **readonly** keywords is **private** controls access to a property declared in a class, while **readonly** controls the modification of a property's value after it has been initialized.
 
