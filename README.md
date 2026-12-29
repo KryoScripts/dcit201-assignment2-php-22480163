@@ -22,7 +22,7 @@ bool(true)
 
 bool(true)
 
-<br><br>
+<br>
 
 === INVALID SCORES ===
 
