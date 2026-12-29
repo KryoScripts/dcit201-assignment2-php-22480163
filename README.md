@@ -33,9 +33,10 @@ bool(false)
 
 
 === STUDENT DETAILS ===
-Name: Ama Mensah
 
-Student ID: 12345678
+Name: Cirrus Do
+
+Student ID: 22440001
 
 Course count: 3
 
@@ -47,7 +48,7 @@ DCIT 201: A
 
 DCIT 203: B+
 
-STAT 111: C+
+DCIT 207: C
 
 DCIT 999: N/A
 
