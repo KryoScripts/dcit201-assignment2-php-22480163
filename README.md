@@ -22,6 +22,7 @@ bool(true)
 
 
 **Q2**
+
 === PRODUCT SUMMARIES ===
 Jasmine Rice 5kg (FD-001) - GHS 120.00 | Expiry Date: 2025-12-31
 Fresh Milk (FD-002) - GHS 45.00 | Expiry Date: 2027-06-30
@@ -49,24 +50,28 @@ Parent class: ElectronicItem
 # README Answers
 
 **Q1**
+
 The difference between the **private** and **readonly** keywords is **private** controls access to a property declared in a class, while **readonly** controls the modification of a property's value after it has been initialized.
 
 Student ID is public and readonly because other classes need to read it but the value must remain unchanged after creation, and the scores are private to prevent any unauthorized modification of academic records.
 
 
 **Q2**
+
 SmartPhone can use $this->name but not $this->sku because the property $name has a protected access modifier, which allows access to superclass and their subclasses, but the property $sku has the private access modifier; it can only be accessed within the class it has been declared in.
 
 Attempt to Override getSku() in FoodItem
 
 
 **Q3**
+
 The checkout() function accepts a PaymenthMethod Interface rather than a specific payment class. This enables each payment class to implement the methods in the interface differently even though the code stays the same.
 
 To support a gift voucher, I would add a new class called GiftVoucher, have it implement the PaymentMethod Interface and define its own methods obtained from the Interface. I will not change the checkout function or existing payment classes.
 
 
 **Q4**
+
 Export() is final because it defines the export process that should remain consistent across all the report exporters. FormatHeader() and formatRow() are abstract because CSV and Markdown require different formatting. It enables the subclasses to implement the required format of the methods.
 
 
