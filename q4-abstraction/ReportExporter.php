@@ -26,7 +26,7 @@ abstract class ReportExporter implements Exportable {
     # Abstract methods
     abstract protected function formatHeader(array $columns): string;
     abstract protected function formatRow(array $row): string;
-    abstract protected function formatFooter(int $count): string {
+    protected function formatFooter(int $count): string {
         return "Records: " . $count . " | " . $this->stamp($this->date);
     }
 
