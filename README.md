@@ -12,7 +12,7 @@ https://github.com/KryoScripts/dcit201-assignment2-php-22480163.git
 
 # Output for each question
 
-###**Q1: ENCAPSULATION**
+### Q1: ENCAPSULATION
 
 === VALID SCORES ===
 
