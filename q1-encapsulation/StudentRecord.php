@@ -42,7 +42,7 @@ class StudentRecord {
     # Adding a course score
 
     public function addScore(string $courseCode, float $score): bool {
-        if(!preg_match("/^[A-Z]{4} \\d{3}$", $courseCode)) {
+        if(!preg_match("/^[A-Z]{4} \\d{3}$/", $courseCode)) {
             return false;
         }
 
