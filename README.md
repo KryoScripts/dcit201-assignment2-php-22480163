@@ -197,6 +197,7 @@ The difference between the **private** and **readonly** keywords is **private** 
 
 Student ID is public and readonly because other classes need to read it but the value must remain unchanged after creation, and the scores are private to prevent any unauthorized modification of academic records.
 
+<br>
 
 **Q2: INHERITANCE**
 
@@ -204,6 +205,7 @@ SmartPhone can use $this->name but not $this->sku because the property $name has
 
 Attempt to Override getSku() in FoodItem
 
+<br>
 
 **Q3: POLYMORPHISM**
 
@@ -211,6 +213,7 @@ The checkout() function accepts a PaymenthMethod Interface rather than a specifi
 
 To support a gift voucher, I would add a new class called GiftVoucher, have it implement the PaymentMethod Interface and define its own methods obtained from the Interface. I will not change the checkout function or existing payment classes.
 
+<br>
 
 **Q4: ABSTRACTION**
 
