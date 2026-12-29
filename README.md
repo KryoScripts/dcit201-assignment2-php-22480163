@@ -12,7 +12,7 @@ https://github.com/KryoScripts/dcit201-assignment2-php-22480163.git
 
 # Output for each question
 
-**Q1**
+**Q1: ENCAPSULATION**
 
 === VALID SCORES ===
 
@@ -78,7 +78,7 @@ Error: Cannot modify readonly property StudentRecord::$studentId
 
 
 
-**Q2**
+**Q2: INHERITANCE**
 
 === PRODUCT SUMMARIES ===
 
@@ -115,7 +115,7 @@ Parent class: ElectronicItem
 <br><br>
 
 
-**Q3**
+**Q3: POLYMORPHISM**
 
 
 === CHECKOUT TESTS ===
@@ -139,7 +139,7 @@ Invalid number provided: Phone number must be 10 digits starting with 0.
 <br><br>
 
 
-**Q4**
+**Q4: ABSTRACTION**
 
 === CSV REPORT ===
 
@@ -191,28 +191,28 @@ Caught error: Cannot instantiate abstract class ReportExporter
 
 # README Answers
 
-**Q1**
+**Q1: ENCAPSULATION**
 
 The difference between the **private** and **readonly** keywords is **private** controls access to a property declared in a class, while **readonly** controls the modification of a property's value after it has been initialized.
 
 Student ID is public and readonly because other classes need to read it but the value must remain unchanged after creation, and the scores are private to prevent any unauthorized modification of academic records.
 
 
-**Q2**
+**Q2: INHERITANCE**
 
 SmartPhone can use $this->name but not $this->sku because the property $name has a protected access modifier, which allows access to superclass and their subclasses, but the property $sku has the private access modifier; it can only be accessed within the class it has been declared in.
 
 Attempt to Override getSku() in FoodItem
 
 
-**Q3**
+**Q3: POLYMORPHISM**
 
 The checkout() function accepts a PaymenthMethod Interface rather than a specific payment class. This enables each payment class to implement the methods in the interface differently even though the code stays the same.
 
 To support a gift voucher, I would add a new class called GiftVoucher, have it implement the PaymentMethod Interface and define its own methods obtained from the Interface. I will not change the checkout function or existing payment classes.
 
 
-**Q4**
+**Q4: ABSTRACTION**
 
 Export() is final because it defines the export process that should remain consistent across all the report exporters. FormatHeader() and formatRow() are abstract because CSV and Markdown require different formatting. It enables the subclasses to implement the required format of the methods.
 
