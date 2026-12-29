@@ -23,6 +23,49 @@ bool(true)
 bool(true)
 
 
+=== INVALID SCORES ===
+
+bool(false)
+
+bool(false)
+
+bool(false)
+
+
+=== STUDENT DETAILS ===
+Name: Ama Mensah
+
+Student ID: 12345678
+
+Course count: 3
+
+Average: 74.67
+
+=== GRADES ===
+
+DCIT 201: A
+
+DCIT 203: B+
+
+STAT 111: C+
+
+DCIT 999: N/A
+
+
+=== EMPTY NAME TEST ===
+
+Caught exception: Name cannot be empty.
+
+=== PRIVATE SCORES TEST ===
+
+Caught error: Cannot access private property StudentRecord::$scores
+
+=== READONLY STUDENT ID TEST ===
+
+Caught error: Cannot modify readonly property StudentRecord::$studentId
+
+
+
 
 **Q2**
 
@@ -57,9 +100,72 @@ bool(true)
 Parent class: ElectronicItem
 
 
+
+
 **Q3**
 
+
+=== CHECKOUT TESTS ===
+
+Amount: GHS 200.00 | Method: Mobile Money (MTN - 024****567) | Fee: GHS 2.00 | Total: GHS 202.00
+
+Amount: GHS 200.00 | Method: Card Payment (****5678) | Fee: GHS 5.00 | Total: GHS 205.00
+
+Amount: GHS 200.00 | Method: Cash Payment | Fee: GHS 0.00 | Total: GHS 200.00
+
+Amount: GHS 200.00 | Method: Bank Transfer (GCB Bank) | Fee: GHS 3.50 | Total: GHS 203.50
+
+Total fees: GHS 10.50
+
+=== INVALID MOBILE MONEY TEST ===
+
+Caught exception: Phone number must be 10 digits starting with 0.
+
+
+
+
 **Q4**
+
+=== CSV REPORT ===
+
+StudentID,Name,DCIT201
+
+12345678,Ama Mensah,85
+
+23456789,Kofi Boateng,76
+
+34567890,Abena Owusu,92
+
+Records: 3,Generated on 2026-12-28
+
+
+=== MARKDOWN REPORT ===
+
+# Lab Scores Report
+
+| StudentID | Name | DCIT201 |
+
+| --- | --- | --- |
+
+| 12345678 | Ama Mensah | 85 |
+
+| 23456789 | Kofi Boateng | 76 |
+
+| 34567890 | Abena Owusu | 92 |
+
+**Records:** 3 | Generated on 2026-12-28
+
+=== SAVE REPORTS ===
+
+CSV saved to: output/student_scores.csv
+
+Markdown saved to: output/student_scores.md
+
+=== ABSTRACT CLASS TEST ===
+
+Caught error: Cannot instantiate abstract class ReportExporter
+
+
 
 
 
