@@ -17,7 +17,13 @@ Open a terminal in the main project folder.
 
 Go into each question folder
 
-Then in the terminal, use the command 'php index.php' to run it.
+Then in the terminal, use the command {
+
+    php index.php
+
+}
+
+to run it.
 
 
 
