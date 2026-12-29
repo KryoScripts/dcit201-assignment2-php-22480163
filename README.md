@@ -9,6 +9,17 @@ OOP in PHP
 https://github.com/KryoScripts/dcit201-assignment2-php-22480163.git
 
 
+# How to Run each question
+
+Clone repository to local machine. 
+
+Open a terminal in the main project folder. 
+
+Go into each question folder
+
+Then in the terminal, use the command 'php index.php' to run it.
+
+
 
 # Output for each question
 
