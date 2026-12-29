@@ -157,7 +157,7 @@ Records: 3, Generated on 2026-12-28
 
 === MARKDOWN REPORT ===
 
-# Lab Scores Report
+Lab Scores Report
 
 | StudentID | Name | DCIT201 |
 
