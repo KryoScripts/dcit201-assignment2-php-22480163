@@ -41,7 +41,7 @@ try {
     echo "\n=== STUDENT DETAILS ===\n";
 
     echo "Name: " . $student->getName() . "\n";
-    echo "Student ID: " . $student->studentID() . "\n";
+    echo "Student ID: " . $student->studentId() . "\n";
     echo "Course count: " . $student->getCourseCount() . "\n";
     echo "Average: " . $student->getAverage() . "\n";
 
@@ -49,9 +49,10 @@ try {
     # Showing some grades
     echo "\n=== GRADES ===\n";
 
-    echo "DCIT 201: " . $student->getGrade() . "\n";
-    echo "DCIT 203: " . $student->getGrade() . "\n";
-    echo "DCIT 207: " . $student->getGrade() . "\n";
+    echo "DCIT 201: " . $student->getGrade("DCIT 201") . "\n";
+    echo "DCIT 203: " . $student->getGrade("DCIT 203") . "\n";
+    echo "DCIT 207: " . $student->getGrade("DCIT 207") . "\n";
+    echo "DCIT 999: " . $student->getGrade("DCIT 999") . "\n";
 
 
     # Showing a rejected empty name
@@ -72,7 +73,7 @@ try {
         var_dump($student->scores);
     }
     catch (Error $e) {
-        echo "Invalid score: " . $e->getMessage() . "\n";
+        echo "Private scores: " . $e->getMessage() . "\n";
     }
 
 
@@ -80,7 +81,7 @@ try {
     echo "\n=== READONLY STUDENT ID TEST ===\n";
 
     try {
-        $student->studentID = "22440002";
+        $student->studentId = "22440002";
     }
     catch (Error $e) {
         echo "Invalid ID: " . $e->getMessage() . "\n";
