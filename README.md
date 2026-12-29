@@ -15,6 +15,7 @@ https://github.com/KryoScripts/dcit201-assignment2-php-22480163.git
 **Q1**
 
 === VALID SCORES ===
+
 bool(true)
 
 bool(true)
@@ -26,6 +27,7 @@ bool(true)
 **Q2**
 
 === PRODUCT SUMMARIES ===
+
 Jasmine Rice 5kg (FD-001) - GHS 120.00 | Expiry Date: 2025-12-31
 
 Fresh Milk (FD-002) - GHS 45.00 | Expiry Date: 2027-06-30
@@ -34,17 +36,22 @@ Dell Laptop (EL-001) - GHS 4500.00 | Warranty: 24
 
 Samsung Galaxy (SP-001) - GHS 2000.00 | Warranty: 12 | Storage: 256GB
 
+
+
 === EXPIRY TESTS ===
+
 Rice expired: bool(true)
 
 Milk expired: bool(false)
 
 
 === SMARTPHONE DISCOUNT ===
+
 Samsung Galaxy (SP-001) - GHS 1800.00 | Warranty: 12 | Storage: 256GB
 
 
 === INHERITANCE TESTS ===
+
 bool(true)
 
 Parent class: ElectronicItem
