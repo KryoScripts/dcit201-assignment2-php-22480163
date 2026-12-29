@@ -204,7 +204,7 @@ Student ID is public and readonly because other classes need to read it but the 
 SmartPhone can use $this->name but not $this->sku because the property $name has a protected access modifier, which allows access to superclass and their subclasses, but the property $sku has the private access modifier; it can only be accessed within the class it has been declared in.
 
 public function getSku(): string
-{
+{ "\n+tab"
     return "Food SKU";
 }
 
