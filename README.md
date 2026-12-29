@@ -60,19 +60,19 @@ DCIT 999: N/A
 
 === EMPTY NAME TEST ===
 
-Caught exception: Name cannot be empty.
+Invalid name: Name cannot be empty.
 
 <br>
 
 === PRIVATE SCORES TEST ===
 
-Caught error: Cannot access private property StudentRecord::$scores
+Private scores: Cannot access private property StudentRecord::$scores
 
 <br>
 
 === READONLY STUDENT ID TEST ===
 
-Caught error: Cannot modify readonly property StudentRecord::$studentId
+Error: Cannot modify readonly property StudentRecord::$studentId
 
 <br><br>
 
@@ -134,7 +134,7 @@ Total fees: GHS 10.50
 
 === INVALID MOBILE MONEY TEST ===
 
-Caught exception: Phone number must be 10 digits starting with 0.
+Invalid number provided: Phone number must be 10 digits starting with 0.
 
 <br><br>
 
@@ -143,15 +143,15 @@ Caught exception: Phone number must be 10 digits starting with 0.
 
 === CSV REPORT ===
 
-StudentID,Name,DCIT201
+StudentID, Name, DCIT201
 
-12345678,Ama Mensah,85
+22440001, Cirrus Do, 90
 
-23456789,Kofi Boateng,76
+22440002, Saoirse Lang, 70
 
-34567890,Abena Owusu,92
+22440003, Robert Smith, 55
 
-Records: 3,Generated on 2026-12-28
+Records: 3, Generated on 2026-12-28
 
 <br>
 
@@ -163,11 +163,11 @@ Records: 3,Generated on 2026-12-28
 
 | --- | --- | --- |
 
-| 12345678 | Ama Mensah | 85 |
+| 22440001 | Cirrus Do | 90 |
 
-| 23456789 | Kofi Boateng | 76 |
+| 22440002 | Saoirse Lang | 70 |
 
-| 34567890 | Abena Owusu | 92 |
+| 22440003 | Robert Smith | 55 |
 
 **Records:** 3 | Generated on 2026-12-28
 
@@ -191,7 +191,7 @@ Caught error: Cannot instantiate abstract class ReportExporter
 
 # README Answers
 
-#**Q1**
+**Q1**
 
 The difference between the **private** and **readonly** keywords is **private** controls access to a property declared in a class, while **readonly** controls the modification of a property's value after it has been initialized.
 
