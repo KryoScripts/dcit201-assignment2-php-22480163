@@ -10,10 +10,10 @@ declare(strict_types = 1);
 
 class StudentRecord {
     public function __construct(
-          public readonly string $studentID,
+          public readonly string $studentId,
           private string $name
     ) {
-       if(!preg_match("/^\\d{8}$/", $studentID)) {
+       if(!preg_match("/^\\d{8}$/", $studentId)) {
            throw new InvalidArgumentException("Student ID must be exactly 8 digits!");
        }
        $this->setName($name);
