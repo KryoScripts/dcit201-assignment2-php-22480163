@@ -12,7 +12,7 @@ https://github.com/KryoScripts/dcit201-assignment2-php-22480163.git
 
 # Output for each question
 
-### Q1: ENCAPSULATION
+**Q1: ENCAPSULATION**
 
 === VALID SCORES ===
 
@@ -203,7 +203,12 @@ Student ID is public and readonly because other classes need to read it but the 
 
 SmartPhone can use $this->name but not $this->sku because the property $name has a protected access modifier, which allows access to superclass and their subclasses, but the property $sku has the private access modifier; it can only be accessed within the class it has been declared in.
 
-Attempt to Override getSku() in FoodItem
+public function getSku(): string
+{
+    return "Food SKU";
+}
+
+The final keyword prevents subclasses from overriding the method; protecting original implementation.
 
 <br>
 
@@ -219,15 +224,12 @@ To support a gift voucher, I would add a new class called GiftVoucher, have it i
 
 Export() is final because it defines the export process that should remain consistent across all the report exporters. FormatHeader() and formatRow() are abstract because CSV and Markdown require different formatting. It enables the subclasses to implement the required format of the methods.
 
-**Comparison of the interface, abstract class, and trait**
-
-The interface Exportable defines the methods that every exporter must implement. It provides a common contract for different export formats.
+The interface Exportable defines the methods that every exporter must implement.
 
 The abstract class ReportExporter provides shared properties and functionality, including the export process and footer formatting. It also defines abstract methods that subclasses must implement.
 
 The Timestampable trait provides reusable functionality for generating timestamps. It allows the stamp() method to be reused without requiring a separate inheritance relationship.
 
-Together, these components promote code reuse, consistency, and flexibility.
 
 
 
